@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:maps="http://schemas.microsoft.com/dotnet/2021/maui/maps"
+             x:Class="PM23_60851.MainPage">
+
+    <Grid RowDefinitions="*,Auto,Auto"
+          Padding="10"
+          RowSpacing="10">
+
+        <maps:Map Grid.Row="0"
+                  x:Name="Mapa"
+                  IsShowingUser="True" />
+
+        <Grid Grid.Row="1"
+              ColumnDefinitions="*,*"
+              RowDefinitions="Auto,Auto"
+              ColumnSpacing="8"
+              RowSpacing="8">
+            <Button Grid.Row="0"
+                    Grid.Column="0"
+                    Text="Acercar (1 km)"
+                    Clicked="OnAcercarClicked" />
+            <Button Grid.Row="0"
+                    Grid.Column="1"
+                    Text="Alejar (10 km)"
+                    Clicked="OnAlejarClicked" />
+            <Button Grid.Row="1"
+                    Grid.Column="0"
+                    Text="Mi ubicación"
+                    Clicked="OnObtenerCoordenadasClicked" />
+            <Button Grid.Row="1"
+                    Grid.Column="1"
+                    Text="Sucursal más cercana"
+                    Clicked="OnsucursalMasCercaClicked" />
+        </Grid>
+
+        <Label Grid.Row="2"
+               x:Name="lblEstado"
+               Text="Toca un botón"
+               FontSize="18"
+               Padding="10"
+               BackgroundColor="#F59127" />
+    </Grid>
+
+
+</ContentPage>
