@@ -56,6 +56,8 @@ namespace PM23_60851
    
         private void MirarPunto(double Kilometros)
         {
+            //centro + radio = la zona que el mapa mostrara
+            //radio chico = mas zoom. Radio grande se ve mas ciudad
             Mapa.MoveToRegion(MapSpan.FromCenterAndRadius(miUbicacion, Distance.FromKilometers(Kilometros)));
         }
 
@@ -188,7 +190,7 @@ namespace PM23_60851
                     MapSpan.FromCenterAndRadius(
                         ubicacion,
                         Distance.FromKilometers(1)));
-   
+
                 //Actualiza la ubicación usada para calcular la sucursal más cercana.
                 miUbicacion = new Location(ubicacion.Latitude, ubicacion.Longitude);
 
